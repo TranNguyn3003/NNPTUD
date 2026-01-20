@@ -1,2 +1,1 @@
-# NNPTUD
 TranDucNguyen_2280602126
